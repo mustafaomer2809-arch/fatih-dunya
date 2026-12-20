@@ -1412,7 +1412,7 @@
         if (b.hp === 0) {
           acc.gold += 4000; acc.iron += 1500; b.hp = 1000;
           addXp(120);
-          addLog(`ZAFER! ${b.name} düşürüldü, +4.000 Altın ve +1.500 Demir yağmalandı.`);
+          addLog(`ZAFER! ${b.name} düşürüldü, +40.000 Altın ve +1.500 Demir yağmalandı.`);
         } else {
           addXp(15 + Math.floor((s.damage + s.bdamage) / 20));
           addLog(`Savaş raporu: ${b.name} kalesine ${s.damage + s.bdamage} hasar verildi (Kalan HP: ${b.hp}).`);
